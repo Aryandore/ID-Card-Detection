@@ -52,7 +52,7 @@ pip install -r requirements.txt
 2. Connect your phone and computer to the same Wi-Fi network.
 3. Open the app and start the server.
 4. Copy the IP address displayed by the app.
-5. Update the phone IP address in `ip_camera_detection.py`.
+5. Update the phone IP address in `inference.py`.
 
 ## Model Setup
 
@@ -61,7 +61,7 @@ Place your trained model (`best.pt`) in the appropriate model directory and upda
 ## Run the Project
 
 ```bash
-python ip_camera_detection.py
+python inference.py
 ```
 
 Press **Q** to close the camera window.
@@ -75,7 +75,7 @@ ID_Card_Detection/
 ├── models/
 ├── runs/
 ├── scripts/
-├── ip_camera_detection.py
+├── inference.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
