@@ -1,0 +1,9 @@
+path: D:/ID_Card_Detection/dataset
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: id
+  1: not_id
